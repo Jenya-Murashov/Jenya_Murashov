@@ -1,0 +1,5 @@
+INFO application started
+WARNING some issue
+ERROR connection failed
+DEBUG processing data
+ERROR timeout exceeded
